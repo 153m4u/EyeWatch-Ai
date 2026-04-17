@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Bento Grid Theme Colors */
+  --color-bento-bg: #05070a;
+  --color-bento-card: #0f1218;
+  --color-bento-accent: #00ff88;
+  --color-bento-accent-soft: rgba(0, 255, 136, 0.1);
+  --color-bento-text-main: #e2e8f0;
+  --color-bento-text-dim: #94a3b8;
+  --color-bento-border: #1e293b;
+  --color-bento-danger: #ff4757;
+}
+
+@layer base {
+  body {
+    @apply bg-bento-bg text-bento-text-main antialiased font-sans;
+  }
+}
+
+@layer components {
+  .bento-card {
+    @apply bg-bento-card border border-bento-border rounded-2xl p-5 flex flex-col relative transition-all duration-300;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-bento-border rounded-full hover:bg-bento-accent/30 transition-colors;
+  }
+}

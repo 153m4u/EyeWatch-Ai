@@ -1,0 +1,12 @@
+{
+  "name": "EyeWatch AI: CCTV Human Detector",
+  "description": "Smart CCTV notification analyzer that uses Gemini AI to accurately detect humans in security snapshots, reducing false alarms from shadows, animals, or wind-blown objects.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Scanning",
+    "Human Detection",
+    "Real-time Analysis"
+  ]
+}
